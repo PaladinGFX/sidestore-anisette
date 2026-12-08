@@ -1,0 +1,12 @@
+{
+  "servers": [
+    {
+      "name": "Local Anisette",
+      "address": "http://192.168.0.5:6969"
+    },
+    {
+      "name": "Remote Anisette",
+      "address": "http://100.118.160.80:6969"
+    }
+  ]
+}
